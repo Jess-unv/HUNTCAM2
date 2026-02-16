@@ -18,7 +18,7 @@ import { StatusBar } from 'expo-status-bar';
 
 const { width, height } = Dimensions.get('window');
 
-const HUGGING_FACE_TOKEN = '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';
+//const HUGGING_FACE_TOKEN = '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';
 const THEME_COLOR = '#FF0033'; 
 
 const CATEGORIAS = [
